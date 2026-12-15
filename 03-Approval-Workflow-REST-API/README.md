@@ -17,7 +17,7 @@ Spring Boot 3.4.5 + Java 17 + MongoDB Atlas/local MongoDB. This implementation f
 ## Configure MongoDB
 PowerShell (use your own Atlas URI; never commit it):
 ```powershell
-$env:MONGODB_URI="mongodb+srv://YOUR_USERNAME:YOUR_URL_ENCODED_PASSWORD@YOUR_CLUSTER.mongodb.net/approval_flow_db?retryWrites=true&w=majority"
+$env:MONGODB_URI="<YOUR_MONGODB_CONNECTION_STRING>"
 mvn spring-boot:run
 ```
 The URI environment variable is optional for local development; the default is `mongodb://localhost:27017/approval_flow_db`. The app will use the database `approval_flow_db` and collection names `users` and `requests`.
